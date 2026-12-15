@@ -7,3 +7,6 @@
 [submodule "uspek-js-playground"]
 	path = uspek-js-playground
 	url = https://github.com/mareklangiewicz/uspek-js-playground.git
+[submodule "noh-docs"]
+	path = noh-docs
+	url = https://github.com/mareklangiewicz/noh.git
