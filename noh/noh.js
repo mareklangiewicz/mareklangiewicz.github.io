@@ -282,7 +282,7 @@ noh.arr.isArrayLike = function(arr) {
   if(arr == undefined) return false;
   if(arr == null) return false;
   if(arr instanceof jQuery) return true;
-  if(jQuery.isArray(arr)) return true;
+  if(Array.isArray(arr)) return true;
   var len = arr.length;
   if(typeof(len) !== "number") return false;
   if(len == 0) return true;
